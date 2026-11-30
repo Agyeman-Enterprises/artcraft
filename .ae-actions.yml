@@ -1,0 +1,14 @@
+# artcraft — the execution path is AE, not GitHub.
+#
+# Owner order 2026-12-01 (lane gh-actions-retire-1201): no GitHub Actions. This file replaces
+# the .github/workflows files removed in the same change with the repository's own checks,
+# executed by the AE runner fleet. Enforcement (GATE7/attestation) is the AE change gate and
+# the evidence job for the exact SHA (canon 98), never a GitHub workflow.
+name: artcraft
+on: [push, pull_request]
+runtime: rust:1-bookworm
+steps:
+  - name: build
+    run: cargo build --locked
+  - name: test
+    run: cargo test --locked
