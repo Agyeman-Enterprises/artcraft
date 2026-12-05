@@ -1,0 +1,106 @@
+{
+  "schema": "ae.krepis.repairs/1",
+  "app": "lane-e-artcraft",
+  "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+  "at": "2026-12-05T08:23:11.674Z",
+  "items": [
+    {
+      "row": "PH-03",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "the app declares no preview host, so a preview probe cannot be aimed"
+    },
+    {
+      "row": "PH-04",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "no security run was supplied: run krepis-loadsec run --app-root /home/ariadne/dev/_wt-lane-e-artcraft-ph --build b8e2c216b0ac47ddcc6499ebf882e8208c970306 --phase security --out <file> and pass --observation PH-04=<file>; a declaration or a source read never proves a scan. A declaration or a source read never proves an executed run."
+    },
+    {
+      "row": "PH-05",
+      "state": "UNVERIFIED",
+      "owner": "builder (evidence work)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "the declaration has no data.database section, so there is no schema, migration corpus or preview/production separation to measure"
+    },
+    {
+      "row": "PH-06",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "the app declares no preview host, so a preview probe cannot be aimed"
+    },
+    {
+      "row": "PH-08",
+      "state": "UNVERIFIED",
+      "owner": "builder (evidence work)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "15 environment name(s) read by shipped source; 15 not declared in .env.example; the deployment's own environment was not read (no sanctioned read of a none deployment's environment exists), so parity is not proven"
+    },
+    {
+      "row": "PH-09",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "no load run was supplied: run krepis-loadsec run --app-root /home/ariadne/dev/_wt-lane-e-artcraft-ph --build b8e2c216b0ac47ddcc6499ebf882e8208c970306 --phase load --out <file> and pass --observation PH-09=<file>; a declared capacity is not a measured one. A declaration or a source read never proves an executed run."
+    },
+    {
+      "row": "PH-10",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "no fault-injection observation was supplied: a known fault must be injected for real (the estate container-kill battery is Srvrsup's door) and recovery observed; container restart settings alone are not an injected fault"
+    },
+    {
+      "row": "PH-11",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "the backup declaration cannot be read: the declaration has no data.backup section; a backups need cannot be answered"
+    },
+    {
+      "row": "PH-12",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "no rollback drill can run: the declaration host has no sanctioned rollback door. Supply --door-status <file> with the live broker's capability answer at this build, or run the drill through the sanctioned door and pass --observation PH-12=<record>"
+    },
+    {
+      "row": "PH-14",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "no builder walk record was supplied: pass --walk <the sealed walk receipt> or declare hardening.rows.PH-14.targets.walk with the reference and the exact SHA the walk covered"
+    },
+    {
+      "row": "PH-15",
+      "state": "UNVERIFIED",
+      "owner": "builder (evidence work)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "conditional halves not fully measured: payments: applies (46 signal file(s)), the control itself was not measured; privacy: applies (3 signal file(s)), the control itself was not measured; accessibility: applies (242 signal file(s)), the control itself was not measured. jurisdiction: the app declares no database, so no project region exists to judge"
+    },
+    {
+      "row": "PH-21",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "the app declares no domain, so there is no live edge to measure"
+    },
+    {
+      "row": "PH-22",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "the declaration has no email section, so there is no domain, sender or mail authentication to prove"
+    },
+    {
+      "row": "PH-23",
+      "state": "BLOCKED",
+      "owner": "estate/platform owner (the method names the missing door)",
+      "recheck": "rerun krepis-harden at the new SHA and re-read this row; a regression against the previous build is named in the recheck",
+      "detail": "no served-build read and no install/upgrade drill were supplied: PH-23 needs the deployed artifact to serve this exact SHA and a clean install plus an upgrade at the same immutable build (--served-sha <40hex>, --observation PH-23=<record>)"
+    }
+  ]
+}

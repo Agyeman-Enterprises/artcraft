@@ -1,9 +1,9 @@
 {
   "schema": "ae.krepis.plan-signature/1",
   "plan": "krepis.yaml",
-  "sha256": "da1c63bfa4b203dd1a0abfe5064b9589959b1c5ce43ce4c7e42507514970058d",
-  "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-  "signed_at": "2026-12-05T08:19:41.774Z",
+  "sha256": "c4be9e031de51a38177f6ba42d69da91eef7fe94dd98c19997f98f94a214be49",
+  "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+  "signed_at": "2026-12-05T08:23:11.796Z",
   "signer": "krepis",
   "generator": {
     "tool": "krepis-proof",
@@ -13,6 +13,6 @@
     "alg": "Ed25519",
     "key_id": "176d329c7edbe9e7",
     "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
-    "value": "PCnT3ic1TSBNxbqZ+LmDwnT24OILqO6Xlqo5b5Ifb1LnmghJu4QLj3vZFZ7aAnpUBmfwLNQU3tJbEXHJzi7XAg=="
+    "value": "B2hjOM/6uFnya1EabIFna3OmZPyDpeVOzTxQp9Lc55CMLNnEEWNrqaUf2GnPp/vaib3a//713Fo8P0g4CQF6CQ=="
   }
 }

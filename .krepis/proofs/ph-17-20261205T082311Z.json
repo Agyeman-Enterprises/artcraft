@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-17",
+  "piece": "hardening",
+  "outcome": "PASS",
+  "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+  "at": "2026-12-05T08:23:11.793Z",
+  "method": "14 repair item(s) recorded with an accountable owner and a recheck: PH-03:BLOCKED, PH-04:BLOCKED, PH-05:UNVERIFIED, PH-06:BLOCKED, PH-08:UNVERIFIED, PH-09:BLOCKED, PH-10:BLOCKED, PH-11:BLOCKED, PH-12:BLOCKED, PH-14:BLOCKED, PH-15:UNVERIFIED, PH-21:BLOCKED, PH-22:BLOCKED, PH-23:BLOCKED",
+  "evidence": {
+    "kind": "file",
+    "ref": "/home/ariadne/dev/_wt-lane-e-artcraft-ph/.krepis/repairs/b8e2c216b0ac47ddcc6499ebf882e8208c970306-20261205T082311Z.json"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-17",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "XdO0vCElZOcsUSaikcxRCVytXr5tLt+oysFMGAOOsotouL/76qYnANfOh4zOqHGgdaaOGlh0vHSUQ6ZdwoVcCA=="
+  }
+}

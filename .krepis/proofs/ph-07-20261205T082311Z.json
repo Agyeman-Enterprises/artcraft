@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-07",
+  "piece": "hardening",
+  "outcome": "PASS",
+  "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+  "at": "2026-12-05T08:23:11.752Z",
+  "method": "0 inbound webhook(s) with a route and a signature/idempotency rule; 8 connected service(s) with an owner and an interface",
+  "evidence": {
+    "kind": "record",
+    "ref": "tree b8e2c216b0ac47ddcc6499ebf882e8208c970306"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-07",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "ZPcmEtjKYJ63ylFi4hRnVg1EbxlKR5BUC7JlO/puphSc/DMuiZH11XJz7vQmLymfYERJ4H9anwnNVJhh4iOoCA=="
+  }
+}

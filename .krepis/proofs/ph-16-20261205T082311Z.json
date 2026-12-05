@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-16",
+  "piece": "hardening",
+  "outcome": "PASS",
+  "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+  "at": "2026-12-05T08:23:11.780Z",
+  "method": "0 scheduled job(s) inventoried; alert route declared; last-good upgrade path declared; cost and maintenance state are not readable from this commit",
+  "evidence": {
+    "kind": "record",
+    "ref": "tree b8e2c216b0ac47ddcc6499ebf882e8208c970306"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-16",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "8keR7nJUH65+T9tZo8bmmLnUx+gmHv8xnal9H3BVPdbQyEiwBxMu+EfoEh9ibjre+YkbNb6dsrY/gNLykkwTBw=="
+  }
+}

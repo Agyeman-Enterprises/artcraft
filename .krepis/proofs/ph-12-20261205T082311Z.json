@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-12",
+  "piece": "rollback",
+  "outcome": "BLOCKED",
+  "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+  "at": "2026-12-05T08:23:11.770Z",
+  "method": "no rollback drill can run: the declaration host has no sanctioned rollback door. Supply --door-status <file> with the live broker's capability answer at this build, or run the drill through the sanctioned door and pass --observation PH-12=<record>",
+  "evidence": {
+    "kind": "record",
+    "ref": "rollback door NO_DOOR"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-12",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "zmO1iDbClixWiaMy8W+OQgh/kT9Ep8vJUczKGXqsQon4+9lM6pIDHdd1Tw278cV02rSjv1yd62n2jq0pFuOPDQ=="
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-08",
+  "piece": "hardening",
+  "outcome": "UNVERIFIED",
+  "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+  "at": "2026-12-05T08:23:11.757Z",
+  "method": "15 environment name(s) read by shipped source; 15 not declared in .env.example; the deployment's own environment was not read (no sanctioned read of a none deployment's environment exists), so parity is not proven",
+  "evidence": {
+    "kind": "record",
+    "ref": "tree b8e2c216b0ac47ddcc6499ebf882e8208c970306"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-08",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "jK1tpbeJymolSbRA7WFEtkzKAdjme3+XDA36gR61YSUw4X3H4uOd3qX5BZpdhxMNndWUV2hM61jlpNA4Yz65BA=="
+  }
+}

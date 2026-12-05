@@ -2,15 +2,15 @@
   "schema": "ae.krepis.status/1",
   "app": "lane-e-artcraft",
   "owner_repo": "agyeman-enterprises/artcraft",
-  "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-  "generated_at": "2026-12-05T08:20:22.837Z",
+  "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+  "generated_at": "2026-12-05T08:23:52.339Z",
   "generator": {
     "tool": "krepis-proof",
     "version": "0.1.0"
   },
   "declaration": {
     "path": "krepis.yaml",
-    "sha256": "da1c63bfa4b203dd1a0abfe5064b9589959b1c5ce43ce4c7e42507514970058d"
+    "sha256": "c4be9e031de51a38177f6ba42d69da91eef7fe94dd98c19997f98f94a214be49"
   },
   "items": [
     {
@@ -20,16 +20,16 @@
       "provided": false,
       "proven": {
         "state": "PROVEN",
-        "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-        "at": "2026-12-05T08:20:19.353Z",
-        "proof_record": "observability-20261205T082019Z.json",
-        "method": "fired KrepisAlertProof-lane-e-artcraft-20261205t081946z-892dad into the estate Alertmanager and waited until the estate feed showed it: forwarder 2026-12-05T08:20:17Z forwarded alertmanager/KrepisAlertProof-lane-e-artcraft-20261205t081946z-892dad/lane-e-artcraft status=0 -> HTTP 200"
+        "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+        "at": "2026-12-05T08:23:52.110Z",
+        "proof_record": "observability-20261205T082352Z.json",
+        "method": "fired KrepisAlertProof-lane-e-artcraft-20261205t082318z-2ac861 into the estate Alertmanager and waited until the estate feed showed it: forwarder 2026-12-05T08:23:50Z forwarded alertmanager/KrepisAlertProof-lane-e-artcraft-20261205t082318z-2ac861/lane-e-artcraft status=0 -> HTTP 200"
       }
     }
   ],
   "declared_half": {
     "state": "PROVEN",
-    "reason": "all 1 declared need(s) proven at build e47349088d91e3b6d0f1e440218dffccb92fa2d9"
+    "reason": "all 1 declared need(s) proven at build b8e2c216b0ac47ddcc6499ebf882e8208c970306"
   },
   "proof_records": [
     {
@@ -39,6 +39,10 @@
     {
       "file": "observability-20261205T082019Z.json",
       "sha256": "1a582f0461054c9d7d0e39d0526c5c52ac6df3a39532165309976d18b9b2d269"
+    },
+    {
+      "file": "observability-20261205T082352Z.json",
+      "sha256": "1574c32f50f80e8f58db7094cbec812673b884ad6207a42771fa5d884cc8d705"
     },
     {
       "file": "ph-01-20261205T081509Z.json",
@@ -53,6 +57,10 @@
       "sha256": "31804448c1f95528d7b928ad9ad849c2777fcbd61ad771997d02f28d7d1b54e4"
     },
     {
+      "file": "ph-01-20261205T082311Z.json",
+      "sha256": "c668ca317988c4bdb0b8f0c147b4991ff7e90d968471cc3a1e9145317b2eec63"
+    },
+    {
       "file": "ph-02-20261205T081509Z.json",
       "sha256": "f7b29a397051495b4a7633eba9a3836afcbb81e1c3bb0fce5809593a2c4e5454"
     },
@@ -63,6 +71,10 @@
     {
       "file": "ph-02-20261205T081941Z.json",
       "sha256": "d8ba7f7f39f9f61ba8542117947fa111bcb8d6657da9eae450ec192db4d3d60d"
+    },
+    {
+      "file": "ph-02-20261205T082311Z.json",
+      "sha256": "b8f08c4322443ad13b4f3a005ea1d2a02626304e83f11f24935e4353d481ddae"
     },
     {
       "file": "ph-03-20261205T081510Z.json",
@@ -77,6 +89,10 @@
       "sha256": "101ee65f01ecc7b62998a3ea00a2fc66ee9bc99d1de8f3f93fd2f87e946cb2d0"
     },
     {
+      "file": "ph-03-20261205T082311Z.json",
+      "sha256": "61e8829be58dc6890033ccac32535d4c07ddfa54ae11aab1a3754d514263fece"
+    },
+    {
       "file": "ph-04-20261205T081510Z.json",
       "sha256": "774994be93862bc4c3f263b0c1d8a4e80fe27646893363a8291ef900fded1e28"
     },
@@ -87,6 +103,10 @@
     {
       "file": "ph-04-20261205T081941Z.json",
       "sha256": "79eea6d2989ff14c5cea8bc835cdb09ff23a4946031f04503cb3d9fe56858d1a"
+    },
+    {
+      "file": "ph-04-20261205T082311Z.json",
+      "sha256": "2aded4e45de638053c740ceede1536e42a3e34eb2c0eb64b5fbe346b47524900"
     },
     {
       "file": "ph-05-20261205T081510Z.json",
@@ -101,6 +121,10 @@
       "sha256": "5d1db92d6edd5bddc425ad8376a36874a0cf919dafe05aa6896e10d4d786d4bb"
     },
     {
+      "file": "ph-05-20261205T082311Z.json",
+      "sha256": "136a14a8341beff61c107fd0f76131644e1aec1601e0b7fba0fb78cdf7c27fa3"
+    },
+    {
       "file": "ph-06-20261205T081510Z.json",
       "sha256": "b86004472b4ae2256f78bafa4c7be429491c20d8bdc7d8f524c92c2c4b54f079"
     },
@@ -111,6 +135,10 @@
     {
       "file": "ph-06-20261205T081941Z.json",
       "sha256": "7ff7d9df7af7d86800348f48463c1475847e56005930fe12d713f91cd93fecb3"
+    },
+    {
+      "file": "ph-06-20261205T082311Z.json",
+      "sha256": "682bc4144417a018bff2533a4ea5dcfb813dc78ca371dad32e5732474aed1af4"
     },
     {
       "file": "ph-07-20261205T081510Z.json",
@@ -125,6 +153,10 @@
       "sha256": "4cda6f63de00bb7e2d1677c5e7be6cace9c9813298485f587b3bf100e3377814"
     },
     {
+      "file": "ph-07-20261205T082311Z.json",
+      "sha256": "b8c75d6f4f8fa3deb68570b188d6a4f9c3579f5054c22755690b9606e58296c5"
+    },
+    {
       "file": "ph-08-20261205T081510Z.json",
       "sha256": "c92b368ca907d3fbff8742a2b4537b0f69c5e604c392061c94de2e64e1567277"
     },
@@ -135,6 +167,10 @@
     {
       "file": "ph-08-20261205T081941Z.json",
       "sha256": "ae377daeafd982eea9e467c983e3b414ea722f3c1de136d4f490fd4058e7eff8"
+    },
+    {
+      "file": "ph-08-20261205T082311Z.json",
+      "sha256": "3544e867447707fc2d27518d7d5439eab5dfd1cbc0d8cba8e735a1a1cc924962"
     },
     {
       "file": "ph-09-20261205T081510Z.json",
@@ -149,6 +185,10 @@
       "sha256": "7eb88bbf96e7bfc0723415b169324e88e21c561b1f22520902b42bef73d94b7e"
     },
     {
+      "file": "ph-09-20261205T082311Z.json",
+      "sha256": "1629581e709e702a9859be0f22580260912335e46b9431db6224bf0fb8de2b7b"
+    },
+    {
       "file": "ph-10-20261205T081510Z.json",
       "sha256": "5c85dd303b2cf50749e8c6c9ad14cbc344cf4e080aa5deed040c6424f15aa8f2"
     },
@@ -159,6 +199,10 @@
     {
       "file": "ph-10-20261205T081941Z.json",
       "sha256": "c4122a26a993dbfe6bbb199294a849132d0851be929cdfdacfab0d1e3644f8e4"
+    },
+    {
+      "file": "ph-10-20261205T082311Z.json",
+      "sha256": "3ce9d0d47ed1f647ebf8f90bf885e883a7fc5348e930cbdb9747891c66538919"
     },
     {
       "file": "ph-11-20261205T081510Z.json",
@@ -173,6 +217,10 @@
       "sha256": "57158004fd4f831c8aaf407546d129c307b7f0acb0db97296963975e5c1ab7bf"
     },
     {
+      "file": "ph-11-20261205T082311Z.json",
+      "sha256": "202a5806db8e58f4dbaddb0cccc5a049b838ed40074d7b3bb43027f6bbdc5147"
+    },
+    {
       "file": "ph-12-20261205T081510Z.json",
       "sha256": "026b2919a69376e7cb24b6cb52d0aace51d5e689ea4da92150fab207f2337420"
     },
@@ -183,6 +231,10 @@
     {
       "file": "ph-12-20261205T081941Z.json",
       "sha256": "841adc5624fa540c1f0bb84251efb6317334b2fc19a4ba267274aef06580ba49"
+    },
+    {
+      "file": "ph-12-20261205T082311Z.json",
+      "sha256": "77c415d1bac94f82998b43df5df24914851677de5e7bed326601bb522ee28fad"
     },
     {
       "file": "ph-13-20261205T081510Z.json",
@@ -197,6 +249,10 @@
       "sha256": "427b2b9c922275a25fb2121829f43c0e2fb6a7391f6c23ca95e18c69885ae176"
     },
     {
+      "file": "ph-13-20261205T082311Z.json",
+      "sha256": "857776c24f0b0d37575b9a3a7daaa6604674ef26d457daaa1d5432d695d25b67"
+    },
+    {
       "file": "ph-14-20261205T081510Z.json",
       "sha256": "1216bec547a9ea90f5c011889766a66d1b9d79591e866cf552b4c45ac7fd3c02"
     },
@@ -207,6 +263,10 @@
     {
       "file": "ph-14-20261205T081941Z.json",
       "sha256": "ad130f37a7a5bacc724a7d6aabdf17988a1dc161dae198e5f0c95b82b9f1aed5"
+    },
+    {
+      "file": "ph-14-20261205T082311Z.json",
+      "sha256": "d3ba816b8ecdab4e16c6b90af9dfbcd250fa31d3c0a545f126f6db72fcff3882"
     },
     {
       "file": "ph-15-20261205T081510Z.json",
@@ -221,6 +281,10 @@
       "sha256": "41a7bb351526fd454697fa046bed80e0955574c1a7503b6babfc2844ffef5ed5"
     },
     {
+      "file": "ph-15-20261205T082311Z.json",
+      "sha256": "99cd9f4e2633a1e3ac170a9777506654fb6d62c8929797d321efe6c2d48a670a"
+    },
+    {
       "file": "ph-16-20261205T081510Z.json",
       "sha256": "80e4a2a6034e25760ca563dcc0fa1ee047ee89c7ad8cbcf456ee4d2d0952854d"
     },
@@ -231,6 +295,10 @@
     {
       "file": "ph-16-20261205T081941Z.json",
       "sha256": "39ad4ed9b454dddbccd6a31cb756efd82c59aeb4cf2fd301db1fb3c5f54969d4"
+    },
+    {
+      "file": "ph-16-20261205T082311Z.json",
+      "sha256": "40d59cbb83de17df4559357a311fad9f3e3d7bfba0b2eca4f4ca58034646bf19"
     },
     {
       "file": "ph-17-20261205T081510Z.json",
@@ -245,6 +313,10 @@
       "sha256": "f9381a1f17c66d30c0e5f1053708ba2bef2a94dd462436fcb2e9309b7265e1e2"
     },
     {
+      "file": "ph-17-20261205T082311Z.json",
+      "sha256": "349c4da5ae929202e812aaa77b6ae0bc82838efd979b814aabd289ed3329db4c"
+    },
+    {
       "file": "ph-21-20261205T081510Z.json",
       "sha256": "ca01dab4a6ef8cd3ff1e07ff86464e0485e56c79d21118ac66aab2a14ad2b89d"
     },
@@ -255,6 +327,10 @@
     {
       "file": "ph-21-20261205T081941Z.json",
       "sha256": "1f9993446e7542e77c829a2b3d81dc1f95eb91ed3724eaed10ed0de7cb1e4c62"
+    },
+    {
+      "file": "ph-21-20261205T082311Z.json",
+      "sha256": "0539fca56a44ee1222f934a6c137e1513ffecd05ca70a3593debdb20c6e7dad2"
     },
     {
       "file": "ph-22-20261205T081510Z.json",
@@ -269,6 +345,10 @@
       "sha256": "436cf51164750d66f23b3bfc61991d418aac0c3f310f7fc7e0fe0066231220ae"
     },
     {
+      "file": "ph-22-20261205T082311Z.json",
+      "sha256": "2eec13f57334bf749f9314f0ae28c9f784da907a5382968df5b78a62e56fd602"
+    },
+    {
       "file": "ph-23-20261205T081510Z.json",
       "sha256": "3e034e2a16c9c91129abdfbfee501382acc2efe271c747b3862639dbdf0d372e"
     },
@@ -281,6 +361,10 @@
       "sha256": "c2b9ec31217cca9774fd6813f709a99e94de171272f18cb707458771217c2735"
     },
     {
+      "file": "ph-23-20261205T082311Z.json",
+      "sha256": "a711792f3dd187d69b6c2fae0a9c1632f7f988bc2b90e77358700500eb0249e0"
+    },
+    {
       "file": "ph-24-20261205T081510Z.json",
       "sha256": "c3f0a288555e2aefd468b17585b01e88a848470deaac0bbe3166e09c40783c6c"
     },
@@ -291,162 +375,166 @@
     {
       "file": "ph-24-20261205T081941Z.json",
       "sha256": "d2131e31b889fd9b7b284afee9f082a2ed102336661fc66e8be0faa333842582"
+    },
+    {
+      "file": "ph-24-20261205T082311Z.json",
+      "sha256": "6fe63ebc9ff19288c53cf7e1662f54f8aecf53d1d0ecf0c7f329aae218a6bf29"
     }
   ],
-  "record_digest": "5d47531ff0e1bd65c460b2f076faf720e5c7750c779d0c28f06c274efd383bc2",
+  "record_digest": "0392ec5e5aff45260c05b5c989d5ffc33551fcc1061b10025cfeb841135d4db4",
   "rows": [
     {
       "row": "PH-01",
       "applies": true,
       "state": "PROVEN",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.677Z",
-      "proof_record": "ph-01-20261205T081941Z.json",
-      "method": "acceptance receipt for e47349088d91e3b6d0f1e440218dffccb92fa2d9: basis owner_order — owner directive DIRECTIVE-lane-e-artcraft-ph-standard.md, written by the launcher for owner orders 2026-11-28 U41 and 2026-12-01: the app is paired with a PH builder from the start of development, and hardening runs beside the build"
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.674Z",
+      "proof_record": "ph-01-20261205T082311Z.json",
+      "method": "acceptance receipt for b8e2c216b0ac47ddcc6499ebf882e8208c970306: basis owner_order — owner directive DIRECTIVE-lane-e-artcraft-ph-standard.md, written by the launcher for owner orders 2026-11-28 U41 and 2026-12-01: the app is paired with a PH builder from the start of development, and hardening runs beside the build"
     },
     {
       "row": "PH-02",
       "applies": true,
       "state": "PROVEN",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.710Z",
-      "proof_record": "ph-02-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.710Z",
+      "proof_record": "ph-02-20261205T082311Z.json",
       "method": "inventory from the exact commit: runtime library-or-cli; 238 route file(s) (frontend/apps/artcraft/app/src/BuildEnvironment.ts, frontend/apps/artcraft/app/src/Classes/ApiHelpers.ts, frontend/apps/artcraft/app/src/Classes/ApiManager/ApiManager.ts, frontend/apps/artcraft/app/src/Classes/ApiManager/BetaKeysApi.ts); host none; 2144 text file(s) inventoried. No deployed surface is declared, so there is no DNS/TLS slot to read."
     },
     {
       "row": "PH-03",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.717Z",
-      "proof_record": "ph-03-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.721Z",
+      "proof_record": "ph-03-20261205T082311Z.json",
       "method": "the app declares no preview host, so a preview probe cannot be aimed"
     },
     {
       "row": "PH-04",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.722Z",
-      "proof_record": "ph-04-20261205T081941Z.json",
-      "method": "no security run was supplied: run krepis-loadsec run --app-root /home/ariadne/dev/_wt-lane-e-artcraft-ph --build e47349088d91e3b6d0f1e440218dffccb92fa2d9 --phase security --out <file> and pass --observation PH-04=<file>; a declaration or a source read never proves a scan. A declaration or a source read never proves an executed run."
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.730Z",
+      "proof_record": "ph-04-20261205T082311Z.json",
+      "method": "no security run was supplied: run krepis-loadsec run --app-root /home/ariadne/dev/_wt-lane-e-artcraft-ph --build b8e2c216b0ac47ddcc6499ebf882e8208c970306 --phase security --out <file> and pass --observation PH-04=<file>; a declaration or a source read never proves a scan. A declaration or a source read never proves an executed run."
     },
     {
       "row": "PH-05",
       "applies": true,
       "state": "UNVERIFIED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.726Z",
-      "proof_record": "ph-05-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.740Z",
+      "proof_record": "ph-05-20261205T082311Z.json",
       "method": "the declaration has no data.database section, so there is no schema, migration corpus or preview/production separation to measure"
     },
     {
       "row": "PH-06",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.730Z",
-      "proof_record": "ph-06-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.746Z",
+      "proof_record": "ph-06-20261205T082311Z.json",
       "method": "the app declares no preview host, so a preview probe cannot be aimed"
     },
     {
       "row": "PH-07",
       "applies": true,
       "state": "PROVEN",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.735Z",
-      "proof_record": "ph-07-20261205T081941Z.json",
-      "method": "0 inbound webhook(s) with a route and a signature/idempotency rule; 6 connected service(s) with an owner and an interface"
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.752Z",
+      "proof_record": "ph-07-20261205T082311Z.json",
+      "method": "0 inbound webhook(s) with a route and a signature/idempotency rule; 8 connected service(s) with an owner and an interface"
     },
     {
       "row": "PH-08",
       "applies": true,
       "state": "UNVERIFIED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.738Z",
-      "proof_record": "ph-08-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.757Z",
+      "proof_record": "ph-08-20261205T082311Z.json",
       "method": "15 environment name(s) read by shipped source; 15 not declared in .env.example; the deployment's own environment was not read (no sanctioned read of a none deployment's environment exists), so parity is not proven"
     },
     {
       "row": "PH-09",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.741Z",
-      "proof_record": "ph-09-20261205T081941Z.json",
-      "method": "no load run was supplied: run krepis-loadsec run --app-root /home/ariadne/dev/_wt-lane-e-artcraft-ph --build e47349088d91e3b6d0f1e440218dffccb92fa2d9 --phase load --out <file> and pass --observation PH-09=<file>; a declared capacity is not a measured one. A declaration or a source read never proves an executed run."
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.760Z",
+      "proof_record": "ph-09-20261205T082311Z.json",
+      "method": "no load run was supplied: run krepis-loadsec run --app-root /home/ariadne/dev/_wt-lane-e-artcraft-ph --build b8e2c216b0ac47ddcc6499ebf882e8208c970306 --phase load --out <file> and pass --observation PH-09=<file>; a declared capacity is not a measured one. A declaration or a source read never proves an executed run."
     },
     {
       "row": "PH-10",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.745Z",
-      "proof_record": "ph-10-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.764Z",
+      "proof_record": "ph-10-20261205T082311Z.json",
       "method": "no fault-injection observation was supplied: a known fault must be injected for real (the estate container-kill battery is Srvrsup's door) and recovery observed; container restart settings alone are not an injected fault"
     },
     {
       "row": "PH-11",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.748Z",
-      "proof_record": "ph-11-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.767Z",
+      "proof_record": "ph-11-20261205T082311Z.json",
       "method": "the backup declaration cannot be read: the declaration has no data.backup section; a backups need cannot be answered"
     },
     {
       "row": "PH-12",
       "applies": true,
-      "state": "UNVERIFIED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.750Z",
-      "proof_record": "ph-12-20261205T081941Z.json",
-      "method": "the rollback plan cannot be read: the declaration has no rollback section (§5)"
+      "state": "BLOCKED",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.770Z",
+      "proof_record": "ph-12-20261205T082311Z.json",
+      "method": "no rollback drill can run: the declaration host has no sanctioned rollback door. Supply --door-status <file> with the live broker's capability answer at this build, or run the drill through the sanctioned door and pass --observation PH-12=<record>"
     },
     {
       "row": "PH-13",
       "applies": true,
       "state": "PROVEN",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.753Z",
-      "proof_record": "ph-13-20261205T081941Z.json",
-      "method": "fired KrepisAlertProof-lane-e-artcraft-20261205t081908z-dd6af2 into the estate Alertmanager and waited until the estate feed showed it: forwarder 2026-12-05T08:19:40Z forwarded alertmanager/KrepisAlertProof-lane-e-artcraft-20261205t081908z-dd6af2/lane-e-artcraft status=0 -> HTTP 200"
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.773Z",
+      "proof_record": "ph-13-20261205T082311Z.json",
+      "method": "fired KrepisAlertProof-lane-e-artcraft-20261205t082238z-1fbb9d into the estate Alertmanager and waited until the estate feed showed it: forwarder 2026-12-05T08:23:09Z forwarded alertmanager/KrepisAlertProof-lane-e-artcraft-20261205t082238z-1fbb9d/lane-e-artcraft status=0 -> HTTP 200"
     },
     {
       "row": "PH-14",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.755Z",
-      "proof_record": "ph-14-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.776Z",
+      "proof_record": "ph-14-20261205T082311Z.json",
       "method": "no builder walk record was supplied: pass --walk <the sealed walk receipt> or declare hardening.rows.PH-14.targets.walk with the reference and the exact SHA the walk covered"
     },
     {
       "row": "PH-15",
       "applies": true,
       "state": "UNVERIFIED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.758Z",
-      "proof_record": "ph-15-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.778Z",
+      "proof_record": "ph-15-20261205T082311Z.json",
       "method": "conditional halves not fully measured: payments: applies (46 signal file(s)), the control itself was not measured; privacy: applies (3 signal file(s)), the control itself was not measured; accessibility: applies (242 signal file(s)), the control itself was not measured. jurisdiction: the app declares no database, so no project region exists to judge"
     },
     {
       "row": "PH-16",
       "applies": true,
-      "state": "UNVERIFIED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.760Z",
-      "proof_record": "ph-16-20261205T081941Z.json",
-      "method": "the exact commit carries 0 scheduled job(s) and the alert route is declared, but no last-good upgrade path is declared"
+      "state": "PROVEN",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.780Z",
+      "proof_record": "ph-16-20261205T082311Z.json",
+      "method": "0 scheduled job(s) inventoried; alert route declared; last-good upgrade path declared; cost and maintenance state are not readable from this commit"
     },
     {
       "row": "PH-17",
       "applies": true,
       "state": "PROVEN",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.770Z",
-      "proof_record": "ph-17-20261205T081941Z.json",
-      "method": "16 repair item(s) recorded with an accountable owner and a recheck: PH-03:BLOCKED, PH-04:BLOCKED, PH-05:UNVERIFIED, PH-06:BLOCKED, PH-08:UNVERIFIED, PH-09:BLOCKED, PH-10:BLOCKED, PH-11:BLOCKED, PH-12:UNVERIFIED, PH-14:BLOCKED, PH-15:UNVERIFIED, PH-16:UNVERIFIED, PH-21:BLOCKED, PH-22:BLOCKED, PH-23:BLOCKED, PH-24:UNVERIFIED"
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.793Z",
+      "proof_record": "ph-17-20261205T082311Z.json",
+      "method": "14 repair item(s) recorded with an accountable owner and a recheck: PH-03:BLOCKED, PH-04:BLOCKED, PH-05:UNVERIFIED, PH-06:BLOCKED, PH-08:UNVERIFIED, PH-09:BLOCKED, PH-10:BLOCKED, PH-11:BLOCKED, PH-12:BLOCKED, PH-14:BLOCKED, PH-15:UNVERIFIED, PH-21:BLOCKED, PH-22:BLOCKED, PH-23:BLOCKED"
     },
     {
       "row": "PH-18",
@@ -470,47 +558,47 @@
       "row": "PH-21",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.762Z",
-      "proof_record": "ph-21-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.783Z",
+      "proof_record": "ph-21-20261205T082311Z.json",
       "method": "the app declares no domain, so there is no live edge to measure"
     },
     {
       "row": "PH-22",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.764Z",
-      "proof_record": "ph-22-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.786Z",
+      "proof_record": "ph-22-20261205T082311Z.json",
       "method": "the declaration has no email section, so there is no domain, sender or mail authentication to prove"
     },
     {
       "row": "PH-23",
       "applies": true,
       "state": "BLOCKED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.766Z",
-      "proof_record": "ph-23-20261205T081941Z.json",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.788Z",
+      "proof_record": "ph-23-20261205T082311Z.json",
       "method": "no served-build read and no install/upgrade drill were supplied: PH-23 needs the deployed artifact to serve this exact SHA and a clean install plus an upgrade at the same immutable build (--served-sha <40hex>, --observation PH-23=<record>)"
     },
     {
       "row": "PH-24",
       "applies": true,
-      "state": "UNVERIFIED",
-      "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
-      "at": "2026-12-05T08:19:41.768Z",
-      "proof_record": "ph-24-20261205T081941Z.json",
-      "method": "the exact commit reads no shared-capability name this reader can classify (15 environment name(s) read), so no dependency table exists"
+      "state": "PROVEN",
+      "build": "b8e2c216b0ac47ddcc6499ebf882e8208c970306",
+      "at": "2026-12-05T08:23:11.790Z",
+      "proof_record": "ph-24-20261205T082311Z.json",
+      "method": "8 dependency(ies) carry an owner and an executable interface; 0 capability name(s) classified from the exact commit"
     }
   ],
   "hardening": {
     "rows_total": 24,
     "applicable": 24,
-    "proven": 5,
-    "advancing": 5,
+    "proven": 7,
+    "advancing": 7,
     "external": 3,
     "complete": false,
-    "reason": "16 applicable Krepis row(s) do not advance: PH-03:BLOCKED, PH-04:BLOCKED, PH-05:UNVERIFIED, PH-06:BLOCKED, PH-08:UNVERIFIED, PH-09:BLOCKED, PH-10:BLOCKED, PH-11:BLOCKED, PH-12:UNVERIFIED, PH-14:BLOCKED, PH-15:UNVERIFIED, PH-16:UNVERIFIED, PH-21:BLOCKED, PH-22:BLOCKED, PH-23:BLOCKED, PH-24:UNVERIFIED"
+    "reason": "14 applicable Krepis row(s) do not advance: PH-03:BLOCKED, PH-04:BLOCKED, PH-05:UNVERIFIED, PH-06:BLOCKED, PH-08:UNVERIFIED, PH-09:BLOCKED, PH-10:BLOCKED, PH-11:BLOCKED, PH-12:BLOCKED, PH-14:BLOCKED, PH-15:UNVERIFIED, PH-21:BLOCKED, PH-22:BLOCKED, PH-23:BLOCKED"
   },
-  "rows_digest": "9aca6bb461ecbe265b6c44d38314769b5d3eddfa96395343d7a37e22abf18f80"
+  "rows_digest": "38a1639c43b01b253103001a9e3328d34680e89b519965da29750e0e79f0c484"
 }
