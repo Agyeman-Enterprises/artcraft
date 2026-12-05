@@ -17,7 +17,7 @@
   "entries": [
     {
       "id": "ae-actions-declaration",
-      "obligation": "CI-01",
+      "obligation": "CI-02",
       "role": "the repository's own declared check entry point on the AE runner fleet",
       "surface": ".ae-actions.yml declares the repository's own build and test commands (cargo build --locked, cargo test --locked) on the AE execution path, replacing the GitHub workflows retired in 5fb780b",
       "design_ref": "none",
@@ -29,6 +29,22 @@
       "change": "Owner order 2026-12-01 retired GitHub Actions from this repository; .ae-actions.yml records the repository's own build and test entry points executed by the AE runner fleet.",
       "direct_test": "The file's run steps are the repository's own suite executed by the AE runner; the change gate remains the local control.",
       "connected_test": "The AeGit checks workflow (.gitea/workflows/checks.yml) executes the repository's own suite at the exact fetched commit and publishes the run as that commit's checks context."
+    },
+    {
+      "id": "aegit-checks-workflow",
+      "obligation": "CI-02",
+      "role": "continuous integration on AE-owned infrastructure (owner directive 2026-11-19, I7)",
+      "surface": "artcraft's checks run on AeGit through .gitea/workflows/checks.yml and the GitHub workflow it replaces is deleted green-before-delete",
+      "design_ref": "none",
+      "state": "none",
+      "backend": ".gitea/workflows/checks.yml",
+      "files": [
+        ".gitea/workflows/checks.yml",
+        "docs/code-worklist.json"
+      ],
+      "change": "The repository's continuous integration moves onto AeGit, AE's own forge: .gitea/workflows/checks.yml runs the repository's own deterministic suite (node preset) at the exact fetched SHA on the AE-owned runner, the broker mirrors each pulled head with actions:sync-aegit-mirror, and actions:publish-aegit-check publishes AeGit's own run at that commit as the GitHub checks context. A GitHub workflow is deleted only after AeGit reports a success run of checks.yml at the exact commit, so the replacement is proved before the old path is removed.",
+      "direct_test": "The workflow's steps are the repository's own suite run by the CI job at the exact commit; the change gate remains the local control.",
+      "connected_test": "A push or pull request makes AeGit execute .gitea/workflows/checks.yml at the exact head on the AE-owned runner, and the run's outcome is published as the checks context."
     }
   ]
 }
