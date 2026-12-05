@@ -1,0 +1,7 @@
+{
+  "schema": "ae.companion/1",
+  "role": "ph",
+  "cli": "claude-deepseek",
+  "directive": "/home/ariadne/status/DIRECTIVE-lane-e-artcraft-ph-standard.md",
+  "worktree": "/home/ariadne/dev/_wt-lane-e-artcraft-ph"
+}
