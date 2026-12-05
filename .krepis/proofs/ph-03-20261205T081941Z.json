@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-03",
+  "piece": "load_security",
+  "outcome": "BLOCKED",
+  "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
+  "at": "2026-12-05T08:19:41.717Z",
+  "method": "the app declares no preview host, so a preview probe cannot be aimed",
+  "evidence": {
+    "kind": "record",
+    "ref": "krepis.yaml#where.domains.preview"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-03",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "XcT72M43sMPMYokPM19AAWNfRXm9mESbLKQDjCRJIq1dX/ZQrlkbIGahwjrRx1qxq9VlbsRLLbxNhH5OnclqCg=="
+  }
+}

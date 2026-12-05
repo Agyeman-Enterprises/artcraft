@@ -1,0 +1,28 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "observability",
+  "piece": "observability",
+  "outcome": "PASS",
+  "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
+  "at": "2026-12-05T08:20:19.353Z",
+  "method": "fired KrepisAlertProof-lane-e-artcraft-20261205t081946z-892dad into the estate Alertmanager and waited until the estate feed showed it: forwarder 2026-12-05T08:20:17Z forwarded alertmanager/KrepisAlertProof-lane-e-artcraft-20261205t081946z-892dad/lane-e-artcraft status=0 -> HTTP 200",
+  "evidence": {
+    "kind": "record",
+    "ref": "forwarder: 2026-12-05T08:20:17Z forwarded alertmanager/KrepisAlertProof-lane-e-artcraft-20261205t081946z-892dad/lane-e-artcraft status=0 -> HTTP 200"
+  },
+  "runner": {
+    "cli": "krepis-observability",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "R+hdrmLoFuvHXTJggawo6qMj1REFmyVe8q1zBp9y73+/5Y4f3RgIIJd+jcC8E3RuqkaqbzwyKl6/xJG8Mn7qAA=="
+  }
+}

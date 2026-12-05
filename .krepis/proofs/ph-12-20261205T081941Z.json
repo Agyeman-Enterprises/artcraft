@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-12",
+  "piece": "rollback",
+  "outcome": "UNVERIFIED",
+  "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
+  "at": "2026-12-05T08:19:41.750Z",
+  "method": "the rollback plan cannot be read: the declaration has no rollback section (§5)",
+  "evidence": {
+    "kind": "record",
+    "ref": "krepis.yaml#rollback"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-12",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "aX3O/iKAdtU0XetlGj/MK6m+Vzu0HmwnOd4HrFTbrz92Z7c850Bu/i1T1h+TInPX6gtPqk+DAPdm/HXFlK7OBA=="
+  }
+}

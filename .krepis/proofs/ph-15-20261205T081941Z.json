@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-15",
+  "piece": "hardening",
+  "outcome": "UNVERIFIED",
+  "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
+  "at": "2026-12-05T08:19:41.758Z",
+  "method": "conditional halves not fully measured: payments: applies (46 signal file(s)), the control itself was not measured; privacy: applies (3 signal file(s)), the control itself was not measured; accessibility: applies (242 signal file(s)), the control itself was not measured. jurisdiction: the app declares no database, so no project region exists to judge",
+  "evidence": {
+    "kind": "record",
+    "ref": "tree e47349088d91e3b6d0f1e440218dffccb92fa2d9"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-15",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "yBp9rN4ZHb5CvZNLHJ1zYGOFWWAw56RvTSRL6ZcijTCoeCZHwNEmUETgzkcoFR9+UZVwEhuAVaHCWGqlUrLABg=="
+  }
+}

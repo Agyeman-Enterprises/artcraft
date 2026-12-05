@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-21",
+  "piece": "traffic",
+  "outcome": "BLOCKED",
+  "build": "e47349088d91e3b6d0f1e440218dffccb92fa2d9",
+  "at": "2026-12-05T08:19:41.762Z",
+  "method": "the app declares no domain, so there is no live edge to measure",
+  "evidence": {
+    "kind": "record",
+    "ref": "krepis.yaml#where.domains"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-21",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "s7SJyKtXb78F21lfY7vMWau0H92Gn7OqXClKYWqa3qYmEG06D8ffidm7c1KYfZ7Ui7kDWdjAE+CFA3Fcy1HFAA=="
+  }
+}
