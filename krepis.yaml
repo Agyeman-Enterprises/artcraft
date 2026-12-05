@@ -3,9 +3,9 @@
 #
 # The builder writes what the app NEEDS; the companion writes what Krepis PROVIDED. No proof, checkmark or status
 # lives here (Krepis INTERFACES §1): proofs are written only by Krepis tooling, stamped with the exact build, into
-# .krepis/. Facts here are measured — the domains below are the estate convention until the builder replaces them
-# with the app's own, and a Coolify app's `containers` block is completed at first deploy from the running
-# container's read-back (see uad/krepis.yaml for the worked example).
+# .krepis/. Facts here are measured: the host below is none because the exact commit has no deployed surface, and
+# a Coolify app's `containers` block is completed at first deploy from the running container's read-back (see
+# uad/krepis.yaml for the worked example).
 #
 # The PH builder's path is mechanical: krepis-harden <repo> <sha> first; krepis-handoff <repo> <sha> once every needed item is PROVEN on that same build.
 # Verdicts are written by those runs at the exact build, never in this file.
@@ -15,18 +15,121 @@ class: non-medical
 owner_repo: agyeman-enterprises/artcraft
 stage: building
 where:
-  host: coolify
-  server: atlas
-  domains:
-    # The estate name convention — the builder confirms the app's real preview and production domains.
-    preview: lane-e-artcraft.agyemanenterprises.com
-    production: lane-e-artcraft.agyemanenterprises.com
+  # Measured from the exact commit: this repository has no deployed web surface — no Dockerfile, compose file,
+  # vercel.json or netlify.toml exists in the tree; its artifacts are desktop installers published from GitHub
+  # releases, and the web backend/website lives in the separate artcraft-services repository. Krepis's schema names
+  # this host "none": no domains, no containers, and no DNS/TLS slot to read (stated, never invented).
+  host: none
 observability:
-  logs: the shared estate collector
-  metrics: the shared estate collector
-  alerts: Kuma watching and the estate alert channel
-  kuma: true
+  # No host of this repository is enrolled in the collector (it deploys nothing): the exact commit has no server
+  # process and no container, so there is no host series to ship and Kuma has nothing to watch. The shared estate
+  # alert route still applies and is what the observability need proves.
+  logs: "the shared estate collector (no host of this repository is enrolled: it deploys nothing)"
+  metrics: "the shared estate collector (no host of this repository is enrolled: it deploys nothing)"
+  alerts: the estate alert feed (ae-ops-feed via Alertmanager to the Srvrsup alert journal); the owner is paged only for one of the five canon E1 human-boundary classes, after a failed automated repair
+  kuma: false
 needs:
   - id: observability
     piece: observability
-    description: the app logs, metrics and alerts wired to the shared estate collector, proven by a test alert that fired and arrived
+    description: the app's alerts wired to the shared estate collector and proven by a test alert that fired through the estate route and arrived at the receiving end
+hardening:
+  rows:
+    PH-01:
+      applies: true
+      targets:
+        acceptance:
+          kind: owner_order
+          basis: "owner directive DIRECTIVE-lane-e-artcraft-ph-standard.md, written by the launcher for owner orders 2026-11-28 U41 and 2026-12-01: the app is paired with a PH builder from the start of development, and hardening runs beside the build"
+    PH-02:
+      applies: true
+    PH-03:
+      applies: true
+    PH-04:
+      applies: true
+    PH-05:
+      applies: true
+    PH-06:
+      applies: true
+    PH-07:
+      applies: true
+      targets:
+        # The desktop app is a client and exposes no inbound webhook route of its own; the one webhook it
+        # configures is the outbound async-result callback it hands to the fal queue. The connected services
+        # below are the provider APIs the exact commit reaches, each with its owner and executable interface.
+        webhooks: []
+        connected_services:
+          - name: ArtCraft backend (artcraft-services storyteller_web)
+            owner: Agyeman Enterprises (artcraft-services repository)
+            interface: "HTTPS JSON API consumed by the artcraft_router api client under the user's website session token (crates/api_clients/artcraft/artcraft_router)"
+            kind: outbound_provider
+          - name: fal
+            owner: fal.ai
+            interface: "HTTPS queue API with webhook_url callbacks (crates/api_clients/fal_client; router_fal_client.rs)"
+            kind: outbound_provider
+          - name: GMICloud
+            owner: GMICloud
+            interface: "HTTPS provider API (crates/api_clients/gmicloud_client)"
+            kind: outbound_provider
+          - name: Sora (OpenAI)
+            owner: OpenAI
+            interface: "HTTPS provider API (crates/api_clients/openai_sora_client)"
+            kind: outbound_provider
+          - name: Grok
+            owner: xAI
+            interface: "HTTPS provider API (crates/api_clients/grok_api_client, crates/api_clients/grok_consumer_client)"
+            kind: outbound_provider
+          - name: Midjourney
+            owner: Midjourney
+            interface: "HTTPS provider API (crates/api_clients/midjourney_client)"
+            kind: outbound_provider
+    PH-08:
+      applies: true
+    PH-09:
+      applies: true
+    PH-10:
+      applies: true
+    PH-11:
+      applies: true
+    PH-12:
+      applies: true
+    PH-13:
+      applies: true
+      targets:
+        alert_routes:
+          - name: estate alert feed
+            destination: estate Alertmanager -> the ops-relay forwarder journal that feeds Srvrsup
+    PH-14:
+      applies: true
+      # No walk target is declared: this lane never walks (PH is product hardening only). krepis-harden records
+      # PH-14 BLOCKED naming the missing record; the FA lane's sealed fake-human walk at a build is passed with
+      # --walk <receipt> when it exists.
+    PH-15:
+      applies: true
+      halves:
+        health:
+          applies: false
+          reason: the product is a creative image/video/3D tool declared non-medical; it has no clinical data model and no field designated PHI
+        payments:
+          applies: true
+        privacy:
+          applies: true
+        accessibility:
+          applies: true
+    PH-16:
+      applies: true
+    PH-17:
+      applies: true
+    PH-18:
+      applies: true
+    PH-19:
+      applies: true
+    PH-20:
+      applies: true
+    PH-21:
+      applies: true
+    PH-22:
+      applies: true
+    PH-23:
+      applies: true
+    PH-24:
+      applies: true

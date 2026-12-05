@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-23",
+  "piece": "rollback",
+  "outcome": "BLOCKED",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:17:06.832Z",
+  "method": "no served-build read and no install/upgrade drill were supplied: PH-23 needs the deployed artifact to serve this exact SHA and a clean install plus an upgrade at the same immutable build (--served-sha <40hex>, --observation PH-23=<record>)",
+  "evidence": {
+    "kind": "record",
+    "ref": "deploy and install drill"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-23",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "i13JPv+rhnJnQI9KRVyPRLNMOZraK4juWBVdwDWLZT9ONGby9gtLsGfEt4QxKibk5hPEoR+5Sbii0NKyzbIMBQ=="
+  }
+}

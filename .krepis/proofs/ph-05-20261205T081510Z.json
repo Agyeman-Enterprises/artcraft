@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-05",
+  "piece": "hardening",
+  "outcome": "UNVERIFIED",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:15:10.011Z",
+  "method": "the declaration has no data.database section, so there is no schema, migration corpus or preview/production separation to measure",
+  "evidence": {
+    "kind": "record",
+    "ref": "krepis.yaml"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-05",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "IlLMFTCpBtQz5LZSxRPPKOAqA4hqG+4H6tBv4d+MvrEQTny41K2qktYRAxk+EG3xMueL6Bkp4XBgYLWzL6DDCA=="
+  }
+}

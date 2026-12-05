@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-10",
+  "piece": "load_security",
+  "outcome": "BLOCKED",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:15:10.029Z",
+  "method": "no fault-injection observation was supplied: a known fault must be injected for real (the estate container-kill battery is Srvrsup's door) and recovery observed; container restart settings alone are not an injected fault",
+  "evidence": {
+    "kind": "record",
+    "ref": "the chaos battery door"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-10",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "Ffudc69qTSCtxJoLWapgC1HHsUSiE5jp0froX0I5/RJOdpihUkfdx5B4Zg/m5IOz298UEx7JYW2L7MSjOJLTAA=="
+  }
+}

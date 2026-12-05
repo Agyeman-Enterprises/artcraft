@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-22",
+  "piece": "email",
+  "outcome": "BLOCKED",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:17:06.828Z",
+  "method": "the declaration has no email section, so there is no domain, sender or mail authentication to prove",
+  "evidence": {
+    "kind": "record",
+    "ref": "krepis.yaml#email"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-22",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "lzZY9keK3lvlNH392MUa1Q8J7sfLIICCMXmhmgzXRQ0fmxWD6KdAC1nd4nnvEANnrB1qNfqwiAkTdQfEElDPBA=="
+  }
+}

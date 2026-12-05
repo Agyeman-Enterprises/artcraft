@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-24",
+  "piece": "hardening",
+  "outcome": "UNVERIFIED",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:17:06.835Z",
+  "method": "the exact commit reads no shared-capability name this reader can classify (15 environment name(s) read), so no dependency table exists",
+  "evidence": {
+    "kind": "record",
+    "ref": "tree 093f3ec3d88c32235907faac07911178484913d2"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-24",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "6V1KEoXWuKooh/8658dF/YHKbsEomSamHRqTBKRILFoj4QUDCclBjnWib9mZAszx71vOD8hYh3gkm3u7PYJZAQ=="
+  }
+}

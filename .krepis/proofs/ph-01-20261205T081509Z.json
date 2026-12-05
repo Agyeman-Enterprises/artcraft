@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-01",
+  "piece": "hardening",
+  "outcome": "PASS",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:15:09.966Z",
+  "method": "acceptance receipt for 093f3ec3d88c32235907faac07911178484913d2: basis owner_order — owner directive DIRECTIVE-lane-e-artcraft-ph-standard.md, written by the launcher for owner orders 2026-11-28 U41 and 2026-12-01: the app is paired with a PH builder from the start of development, and hardening runs beside the build",
+  "evidence": {
+    "kind": "file",
+    "ref": "/home/ariadne/dev/_wt-lane-e-artcraft-ph/.krepis/acceptance/093f3ec3d88c32235907faac07911178484913d2.json"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-01",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "w/BXF0/mQiNtwfMh8D8+KOP3hQkpDuOxwssNLPE9pgZjcigNyTKy9dzx4XNAFVbewT9hFWY5HzNcY/l4as4GDg=="
+  }
+}

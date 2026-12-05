@@ -1,0 +1,15 @@
+{
+  "schema": "ae.krepis.acceptance/1",
+  "app": "lane-e-artcraft",
+  "owner_repo": "agyeman-enterprises/artcraft",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "basis": {
+    "kind": "owner_order",
+    "basis": "owner directive DIRECTIVE-lane-e-artcraft-ph-standard.md, written by the launcher for owner orders 2026-11-28 U41 and 2026-12-01: the app is paired with a PH builder from the start of development, and hardening runs beside the build"
+  },
+  "at": "2026-12-05T08:14:36.814Z",
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  }
+}

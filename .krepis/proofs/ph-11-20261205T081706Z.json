@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-11",
+  "piece": "backups",
+  "outcome": "BLOCKED",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:17:06.797Z",
+  "method": "the backup declaration cannot be read: the declaration has no data.backup section; a backups need cannot be answered",
+  "evidence": {
+    "kind": "record",
+    "ref": "krepis.yaml#data.backup"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-11",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "rfrMc6+ZYR2sVjTptr07/zqdePRTUn4eS7HIR3pUhcGoRSB2+JxrxVD2GPEmwZ0wLz3Fxp/DkvFtXajE8x4cAA=="
+  }
+}

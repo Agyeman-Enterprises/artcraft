@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-02",
+  "piece": "hardening",
+  "outcome": "PASS",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:15:09.995Z",
+  "method": "inventory from the exact commit: runtime library-or-cli; 238 route file(s) (frontend/apps/artcraft/app/src/BuildEnvironment.ts, frontend/apps/artcraft/app/src/Classes/ApiHelpers.ts, frontend/apps/artcraft/app/src/Classes/ApiManager/ApiManager.ts, frontend/apps/artcraft/app/src/Classes/ApiManager/BetaKeysApi.ts); host none; 2142 text file(s) inventoried. No deployed surface is declared, so there is no DNS/TLS slot to read.",
+  "evidence": {
+    "kind": "record",
+    "ref": "tree 093f3ec3d88c32235907faac07911178484913d2"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-02",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "a7Tw2/M3vVPSK8h8Oiiqa5oeCF4VnQe9Tg+Ud9ZBrfc0zemq7Dt430PIkP0zR8DiYoTVu9oPBiqJtu3P/mY2Bg=="
+  }
+}

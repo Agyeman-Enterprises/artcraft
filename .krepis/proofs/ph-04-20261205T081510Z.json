@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-04",
+  "piece": "load_security",
+  "outcome": "BLOCKED",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:15:10.006Z",
+  "method": "no security run was supplied: run krepis-loadsec run --app-root /home/ariadne/dev/_wt-lane-e-artcraft-ph --build 093f3ec3d88c32235907faac07911178484913d2 --phase security --out <file> and pass --observation PH-04=<file>; a declaration or a source read never proves a scan. A declaration or a source read never proves an executed run.",
+  "evidence": {
+    "kind": "record",
+    "ref": "krepis.yaml#security"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-04",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "fkmzfQmdurLjXpcQMSoiaEncptQJm4v+KjFRzhSiMdrGdInK3fMuz8DramIx2NpBoa4lmclHfcWoAIQ1MLP5Dw=="
+  }
+}

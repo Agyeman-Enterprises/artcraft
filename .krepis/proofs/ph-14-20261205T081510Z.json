@@ -1,0 +1,29 @@
+{
+  "schema": "ae.krepis.proof/2",
+  "app": "lane-e-artcraft",
+  "need": "ph-14",
+  "piece": "hardening",
+  "outcome": "BLOCKED",
+  "build": "093f3ec3d88c32235907faac07911178484913d2",
+  "at": "2026-12-05T08:15:10.039Z",
+  "method": "no builder walk record was supplied: pass --walk <the sealed walk receipt> or declare hardening.rows.PH-14.targets.walk with the reference and the exact SHA the walk covered",
+  "evidence": {
+    "kind": "record",
+    "ref": "krepis.yaml#hardening.rows.PH-14.targets.walk"
+  },
+  "runner": {
+    "cli": "krepis-harden",
+    "host": "maxim"
+  },
+  "generator": {
+    "tool": "krepis-proof",
+    "version": "0.1.0"
+  },
+  "row": "PH-14",
+  "signature": {
+    "alg": "Ed25519",
+    "key_id": "176d329c7edbe9e7",
+    "public_key": "VxkYHz16TY6E3WuqVyCsbupP/edg4rPg6nk8hRXqLjI=",
+    "value": "hG8liVC1t+Xa5tv8y7k6X0gwxTw6JLCuUqsfl4RmQRw42VOs7R6u/UlSz8iLaRvaaEoPCzTeiJBc6OH3JhXDBQ=="
+  }
+}
