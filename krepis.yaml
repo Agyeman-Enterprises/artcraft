@@ -1,0 +1,32 @@
+# krepis.yaml — lane-e-artcraft (standard declaration written by the AEFL launcher when the app was paired with its PH
+# builder; owner orders 2026-11-28 U41 and 2026-12-01, CTO 14:20 ChST).
+#
+# The builder writes what the app NEEDS; the companion writes what Krepis PROVIDED. No proof, checkmark or status
+# lives here (Krepis INTERFACES §1): proofs are written only by Krepis tooling, stamped with the exact build, into
+# .krepis/. Facts here are measured — the domains below are the estate convention until the builder replaces them
+# with the app's own, and a Coolify app's `containers` block is completed at first deploy from the running
+# container's read-back (see uad/krepis.yaml for the worked example).
+#
+# The PH builder's path is mechanical: krepis-harden <repo> <sha> first; krepis-handoff <repo> <sha> once every needed item is PROVEN on that same build.
+# Verdicts are written by those runs at the exact build, never in this file.
+krepis: "1"
+app: lane-e-artcraft
+class: non-medical
+owner_repo: agyeman-enterprises/artcraft
+stage: building
+where:
+  host: coolify
+  server: atlas
+  domains:
+    # The estate name convention — the builder confirms the app's real preview and production domains.
+    preview: lane-e-artcraft.agyemanenterprises.com
+    production: lane-e-artcraft.agyemanenterprises.com
+observability:
+  logs: the shared estate collector
+  metrics: the shared estate collector
+  alerts: Kuma watching and the estate alert channel
+  kuma: true
+needs:
+  - id: observability
+    piece: observability
+    description: the app logs, metrics and alerts wired to the shared estate collector, proven by a test alert that fired and arrived

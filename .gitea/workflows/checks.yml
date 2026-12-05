@@ -1,0 +1,115 @@
+---
+# artcraft -- the AeGit execution path (owner directive 2026-11-19, I7).
+#
+# Written by ae-infra tools/ci/onboard_aegit_checks.py from the I7 recipe proved on aenio
+# and kasa: the checkout block below is the one those workflows carry, and the steps run
+# the repository's OWN suite at the exact fetched SHA. The AE change gate remains the
+# control for everything else.
+name: checks
+on: [push, pull_request]
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        env:
+          AE_GIT_URL: https://aegit.agyemanenterprises.com/${{ github.repository }}.git
+          AE_GIT_REF: ${{ github.ref }}
+          AE_GIT_SHA: ${{ github.sha }}
+          AE_GIT_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git init -q .
+          git remote add origin "$AE_GIT_URL"
+          basic="$(printf 'x-access-token:%s' "$AE_GIT_TOKEN" | base64 | tr -d '\n')"
+          GIT_CONFIG_COUNT=3 \
+          GIT_CONFIG_KEY_2=http.https://aegit.agyemanenterprises.com/.extraheader \
+          GIT_CONFIG_VALUE_2="Authorization: Basic $basic" \
+            git fetch -q --depth 1 origin "$AE_GIT_REF"
+          git checkout -q FETCH_HEAD
+          echo "checked out $(git rev-parse HEAD)"
+          test "$(git rev-parse HEAD)" = "$AE_GIT_SHA"
+      # The generated node preset assumed a root package.json with a tests/ directory;
+      # this repository has neither. Its OWN declared entry point is .ae-actions.yml: the
+      # Rust workspace's `cargo build --locked` and `cargo test --locked`. A Tauri build
+      # embeds frontend/apps/artcraft/dist at compile time (generate_context!), so the
+      # sequence the retired release workflows proved is kept: build the frontend first,
+      # then the Rust suite. The toolchain and libraries below are what those commands
+      # really need on a clean Ubuntu runner.
+      - name: system packages for the Tauri build (WebKitGTK, GTK, librsvg, BoringSSL, libclang)
+        run: |
+          set -eu
+          export DEBIAN_FRONTEND=noninteractive
+          ok=""
+          for attempt in 1 2 3 4 5; do
+            if apt-get -o Acquire::Retries=5 update -qq \
+               && apt-get -o Acquire::Retries=5 install -y -qq --no-install-recommends \
+                    build-essential pkg-config libssl-dev cmake perl \
+                    clang libclang-dev llvm \
+                    libwebkit2gtk-4.1-dev libgtk-3-dev libayatana-appindicator3-dev \
+                    librsvg2-dev patchelf curl ca-certificates xz-utils; then
+              ok=1; break
+            fi
+            echo "system packages: apt attempt $attempt failed; retrying" >&2
+            sleep 15
+          done
+          test -n "$ok"
+
+      # The image's node is not guaranteed to meet Nx 21's floor; install node 22 under /opt
+      # and put it first on PATH (never overwrite the image's /usr/local, which holds the
+      # runner's own shim). The proven node-22 block.
+      - name: node-toolchain
+        run: |
+          set -eu
+          mkdir -p /opt/node22
+          curl -fsSL https://nodejs.org/dist/v22.23.4/node-v22.23.4-linux-x64.tar.xz | tar -C /opt/node22 --strip-components=1 -xJ
+          /opt/node22/bin/node --version
+          printf 'PATH=/opt/node22/bin:%s\n' "$PATH" >> "$GITHUB_ENV"
+
+      # The Rust toolchain .ae-actions.yml declares: latest stable (the repository has no
+      # minimum supported version and follows stable). Installed under /opt with the
+      # proven rustup block.
+      - name: rust-toolchain
+        run: |
+          set -eu
+          RUSTUP_HOME=/opt/rustup CARGO_HOME=/opt/cargo \
+            curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \
+            | RUSTUP_HOME=/opt/rustup CARGO_HOME=/opt/cargo sh -s -- -y --default-toolchain stable --profile minimal --no-modify-path
+          RUSTUP_HOME=/opt/rustup CARGO_HOME=/opt/cargo /opt/cargo/bin/cargo --version
+          RUSTUP_HOME=/opt/rustup CARGO_HOME=/opt/cargo /opt/cargo/bin/rustc --version
+          printf 'RUSTUP_HOME=/opt/rustup\n' >> "$GITHUB_ENV"
+
+      # The repository's own suite, exactly as .ae-actions.yml declares it, after the
+      # frontend dist the Tauri compile embeds (the retired release workflows' sequence:
+      # npm ci, then npx nx run artcraft:build). SQLX_OFFLINE=true is the repository's own
+      # documented build environment: the sqlite_tasks query! macros compile from .sqlx
+      # metadata, and script/artcraft/unix_rust_dev.sh exports the same value. The suite
+      # runs as an unprivileged user, the proven CI shape.
+      - name: install and run the repository's own suite
+        run: |
+          set -eu
+          id -u ci >/dev/null 2>&1 || useradd -m ci
+          chown -R ci:ci "$PWD"
+          install -d -o ci -g ci /tmp/artcraft-cargo-home
+          cat > /tmp/run-artcraft-suite.sh <<'SCRIPT'
+          set -eu
+          export HOME=/home/ci
+          export PATH="/opt/node22/bin:/opt/cargo/bin:$PATH"
+          export RUSTUP_HOME=/opt/rustup
+          export CARGO_HOME=/tmp/artcraft-cargo-home
+          export SQLX_OFFLINE=true
+          export NX_DAEMON=false
+          git config --global --add safe.directory "$PWD"
+          node --version
+          npm --version
+          cargo --version
+          cd frontend
+          npm ci --no-audit --no-fund --fetch-retries=5
+          npx nx run artcraft:build
+          test -d apps/artcraft/dist
+          cd ..
+          cargo build --locked
+          cargo test --locked
+          SCRIPT
+          chown ci:ci /tmp/run-artcraft-suite.sh
+          su -m ci -s /bin/bash /tmp/run-artcraft-suite.sh
