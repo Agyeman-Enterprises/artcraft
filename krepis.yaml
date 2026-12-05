@@ -28,6 +28,15 @@ observability:
   metrics: "the shared estate collector (no host of this repository is enrolled: it deploys nothing)"
   alerts: the estate alert feed (ae-ops-feed via Alertmanager to the Srvrsup alert journal); the owner is paged only for one of the five canon E1 human-boundary classes, after a failed automated repair
   kuma: false
+rollback:
+  # The desktop product's distribution rollback: the previous release installer stays published on the upstream
+  # GitHub releases page (storytold/artcraft releases) and the getartcraft.com stable releases, so reinstalling it
+  # replaces a newer build. The embedded SQLite task-DB migration corpus is forward-only (one create-tasks
+  # migration, no down files), so migrations_both_ways is false. There is no server in this repository to fail over.
+  last_good_version: "the previous release installer on the upstream GitHub releases page (storytold/artcraft releases) and the getartcraft.com stable releases; reinstalling it replaces a newer build"
+  migrations_both_ways: false
+  failover:
+    mode: none
 needs:
   - id: observability
     piece: observability
@@ -82,6 +91,14 @@ hardening:
             owner: Midjourney
             interface: "HTTPS provider API (crates/api_clients/midjourney_client)"
             kind: outbound_provider
+          - name: Kinovi
+            owner: Kinovi
+            interface: "HTTPS provider API (crates/api_clients/kinovi_web_client; KINOVI_CUSTOM_API_HOST/KINOVI_CUSTOM_CDN_HOST test overrides)"
+            kind: outbound_provider
+          - name: World Labs
+            owner: World Labs
+            interface: "HTTPS provider API for Marble world/splat generation (crates/api_clients/worldlabs_api_client, crates/api_clients/worldlabs_consumer_client)"
+            kind: outbound_provider
     PH-08:
       applies: true
     PH-09:
@@ -133,3 +150,47 @@ hardening:
       applies: true
     PH-24:
       applies: true
+      targets:
+        # The provider handoff table for a desktop client: every service the exact commit calls, with its owner and
+        # the executable door. All are vendor-managed or product-managed; none is an estate horizontal.
+        dependencies:
+          - capability: product_backend_api
+            provider: ArtCraft backend (artcraft-services storyteller_web)
+            hosting: managed
+            owner: Agyeman Enterprises (artcraft-services repository)
+            interface: "HTTPS JSON API via crates/api_clients/artcraft/artcraft_router under the website session token"
+          - capability: ai_inference
+            provider: fal.ai
+            hosting: managed
+            owner: fal.ai
+            interface: "HTTPS queue API via crates/api_clients/fal_client (webhook_url async callbacks)"
+          - capability: ai_inference
+            provider: GMICloud
+            hosting: managed
+            owner: GMICloud
+            interface: "HTTPS provider API via crates/api_clients/gmicloud_client"
+          - capability: ai_inference
+            provider: OpenAI (Sora)
+            hosting: managed
+            owner: OpenAI
+            interface: "HTTPS provider API via crates/api_clients/openai_sora_client"
+          - capability: ai_inference
+            provider: xAI (Grok)
+            hosting: managed
+            owner: xAI
+            interface: "HTTPS provider API via crates/api_clients/grok_api_client and crates/api_clients/grok_consumer_client"
+          - capability: ai_inference
+            provider: Midjourney
+            hosting: managed
+            owner: Midjourney
+            interface: "HTTPS provider API via crates/api_clients/midjourney_client"
+          - capability: ai_inference
+            provider: Kinovi
+            hosting: managed
+            owner: Kinovi
+            interface: "HTTPS provider API via crates/api_clients/kinovi_web_client"
+          - capability: ai_inference
+            provider: World Labs
+            hosting: managed
+            owner: World Labs
+            interface: "HTTPS provider API via crates/api_clients/worldlabs_api_client and crates/api_clients/worldlabs_consumer_client"
